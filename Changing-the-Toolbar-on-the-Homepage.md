@@ -1,9 +1,10 @@
 # Intro
 Start with the default template for the toolbar located [Here](https://github.com/Civitium/CrowdFiber_ui/blob/master/front_page_toolbar.liquid.html)
 
-The template has 4 major components: Address Search Box, Zone Progress, Social Sharing links and the acknowledgment Image and Text. I'll break down the code of each section and provide a few common examples of user requests we've had.
+The template has 4 major components: Address Search Box, Zone Progress and Social Sharing links. I'll break down the code of each section and provide a few common examples of user requests we've had.
 
 # Sections
+
 ## Address Search Box
 
 Currently the address search box is generated server side. You can insert the address Search Box anywhere within the template using the tag: {{search_by_address}} Today, we are going to Edit to the Template to add the Text Start Here above the Search Address Box
