@@ -42,9 +42,12 @@ Result:
 #### What are we doing?
 
 First you will notice the H3 tag has a style applied: 
+
     <h3 style="margin-top: 0px;">
+
 We do this because the Global Crowd Fiber Stylesheet adds a Margin of 20 Pixels to the top and 10Pixels to the H3 Element. By Defining the style in the tag we override the Crowd Fiber Default, pulling the text closer to the top of the [Well](http://getbootstrap.com/components/#wells). 
 
 The second tag is the P. We are using the P tag with the Class text-center to insure cross browser rendering. 
+
    <p class="text-center">Start Here</p>
 
