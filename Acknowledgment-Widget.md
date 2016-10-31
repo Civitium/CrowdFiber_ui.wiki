@@ -19,9 +19,9 @@ Next is the layout of the image and text in the Default configuration. The Widge
 
 The Variables in this widget are as follows:
 
-* campaign.enable_acknowledgment_in_template returns a True or False Based on the Checkbox "Enable Acknowledgement"
-* campaign.acknowledgment_image_template returns the image url from the image uploaded within the Crowd Fiber Admin Area
-* campaign.acknowledgment_text returns the text string in the Crowd Fiber Admin Area. 
+* **campaign.enable_acknowledgment_in_template** returns a True or False Based on the Checkbox "Enable Acknowledgement"
+* **campaign.acknowledgment_image_template** returns the image url from the image uploaded within the Crowd Fiber Admin Area
+* **campaign.acknowledgment_text** returns the text string in the Crowd Fiber Admin Area. 
 
 
 ## Default Output
