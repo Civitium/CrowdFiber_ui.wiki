@@ -35,3 +35,6 @@ That's not exactly what we are looking for, I'd like to center the text over the
     <div>
       {{search_by_address}}
     </div>
+
+Result: 
+![Result](http://i.imgur.com/ahFf4be.png)
