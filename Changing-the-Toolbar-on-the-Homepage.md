@@ -49,5 +49,5 @@ We do this because the Global Crowd Fiber Stylesheet adds a Margin of 20 Pixels 
 
 The second tag is the P. We are using the P tag with the Class text-center to insure cross browser rendering. 
 
-   <p class="text-center">Start Here</p>
+    <p class="text-center">Start Here</p>
 
