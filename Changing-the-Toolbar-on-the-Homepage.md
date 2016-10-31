@@ -30,7 +30,7 @@ Result:
 
 That's not exactly what we are looking for, I'd like to center the text over the fields and make it larger. We will use the [Bootstrap 3 Type Alignment](http://getbootstrap.com/css/#type-alignment) CSS classes combined with an H3 element. 
 
-    <h3><p class="text-center" style="margin-top: 0px;">Start Here</p></h3>
+    <h3 style="margin-top: 0px;"><p class="text-center">Start Here</p></h3>
     <div id="alert_placeholder"></div>
     <div>
       {{search_by_address}}
